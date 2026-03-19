@@ -1,0 +1,10 @@
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\bin\Debug\Sivar Library pro.exe.config
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\bin\Debug\Sivar Library pro.exe
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\bin\Debug\Sivar Library pro.pdb
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\obj\Debug\Sivar Library pro.csproj.AssemblyReference.cache
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\obj\Debug\Sivar_Library_pro.Form1.resources
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\obj\Debug\Sivar_Library_pro.Properties.Resources.resources
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\obj\Debug\Sivar Library pro.csproj.GenerateResource.cache
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\obj\Debug\Sivar Library pro.csproj.CoreCompileInputs.cache
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\obj\Debug\Sivar Library pro.exe
+C:\Users\hecto\OneDrive\Escritorio\tarea das901\Sivar Library pro\obj\Debug\Sivar Library pro.pdb
